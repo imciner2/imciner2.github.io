@@ -194,7 +194,76 @@
 </div>
 
 <div id="bibliography-type">
+<ul class="bibliography"><div class="csl-year-icon"><h2 class="csl-year-header">Preprints</h2></div><li class="csl-point-journal-icon"><div class="csl-index">[PP1]</div><!--
+    * Bold my name when it appears in the author's list
+    * Replace all uses of italics with the <em> tag so it actually shows up as italics
+    * Replace all uses of bold with the <strong> tag so it actually shows up as bold
+-->
+<div class="csl-block csl-content">
+<span id="baicev2026gpuacceleratedalgorithmhedginglinear">L. M. Baicev, J. Park, <strong>I. McInerney</strong>, and B. Stellato, “GPU-Accelerated Algorithm Hedging for Linear and Quadratic Programming,” Nov. 2026.</span>
 
+<p>
+
+
+
+
+<span class="pub_icons"><a href="https://arxiv.com/abs/2611.41845" target="_blank"><i class="ai ai-fw ai-arxiv"></i>arXiv: 2611.41845</a></span>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<br />
+
+<button class="button button-abs left-align" onclick="toggleViewer('type', 'baicev2026gpuacceleratedalgorithmhedginglinear', 'abstract')">Abstract <i id="type-abstract-button-baicev2026gpuacceleratedalgorithmhedginglinear" class="fas fa-caret-down"></i></button>
+
+<button class="button button-bib left-align" onclick="toggleViewer('type', 'baicev2026gpuacceleratedalgorithmhedginglinear', 'bibtex', '')">Bibtex <i id="type-bibtex-button-baicev2026gpuacceleratedalgorithmhedginglinear" class="fas fa-caret-down"></i></button>
+
+<br />
+
+<div id="type-abstract-baicev2026gpuacceleratedalgorithmhedginglinear" class="summary" style="display: none;">
+<div><p>We present a GPU-accelerated first-order solver for linear programs (LPs) and convex quadratic programs (QPs) that runs an ensemble of algorithm variants on the same problem as a single batch, and stops as soon as one of them converges. We call this algorithm hedging, since no single variant is best on every problem and the ensemble protects the solver against a poor choice of variant. The variants differ in acceleration scheme, step-size rule, and relaxation parameter, but share the same problem matrices. On a GPU, all variants then share one sparse matrix product at a fraction of the cost of separate runs. The underlying method is the alternating direction method of multipliers, in which we replace the linear system solve with one preconditioned projected gradient step, so each iteration needs only matrix-vector products and simple projections. With Halpern iteration and restarts, the method converges linearly on problems with polyhedral constraints, and its iterates certify primal and dual infeasibility. The same batching also solves many instances of a parametric LP or QP at once, with several variants per instance. Our open-source implementation, OSQP-LF, is the new GPU mode of the OSQP solver. On five standard benchmark sets, MIPLIB and Mittelmann for LPs, and Maros-Meszaros, SuiteSparse, and QPLIB for QPs, it is the fastest GPU first-order solver in most cases, and hedging makes it up to five times faster than a single variant. In a portfolio backtest with thousands of QPs, warm starting and batching reduce the total solve time by one to two orders of magnitude compared with interior-point solvers.</p>
+</div>
+</div>
+
+<div id="type-bibtex-baicev2026gpuacceleratedalgorithmhedginglinear" class="summary" style="display: none;">
+<pre>@unpublished{baicev2026gpuacceleratedalgorithmhedginglinear,
+  title = {{GPU}-Accelerated Algorithm Hedging for Linear and Quadratic Programming},
+  author = {Baicev, Liubomir Maxim and Park, Jisun and McInerney, Ian and Stellato, Bartolomeo},
+  year = {2026},
+  month = nov,
+  arxiv = {2611.41845}
+}
+</pre>
+</div>
+
+
+<a href="https://scholar.google.co.uk/citations?hl=en&amp;view_op=view_citation&amp;citation_for_view=FhYROr4AAAAJ:4DMP91E08xMC" target="_blank"><img src="https://img.shields.io/badge/dynamic/json.svg?label=Citations&amp;logo=google-scholar&amp;url=https://ism.engineer/content/citation_count.json&amp;query=baicev2026gpuacceleratedalgorithmhedginglinear&amp;color=blue" /></a>
+
+
+
+</p>
+
+</div>
+</li></ul>
 <br />
 
 <ul class="bibliography"><div class="csl-year-icon"><h2 class="csl-year-header">Peer-reviewed Journal Articles</h2></div><li class="csl-point-journal-icon"><div class="csl-index">[J4]</div><!--
@@ -5271,7 +5340,77 @@ document.getElementById('div-' + param.value).style.display = 'block';
 </p>
 
 </div>
-</li></div><div id="div-optimization" style="display: none;"><div class="csl-year-icon"><h2 class="csl-year-header">Optimization</h2></div><li class="csl-point-conference-icon"><span class="csl-index">[C13]</span><!--
+</li></div><div id="div-optimization" style="display: none;"><div class="csl-year-icon"><h2 class="csl-year-header">Optimization</h2></div><li class="csl-point-journal-icon"><span class="csl-index">[PP1]</span><!--
+    * Bold my name when it appears in the author's list
+    * Replace all uses of italics with the <em> tag so it actually shows up as italics
+    * Replace all uses of bold with the <strong> tag so it actually shows up as bold
+-->
+<div class="csl-block csl-content">
+<span id="baicev2026gpuacceleratedalgorithmhedginglinear">L. M. Baicev, J. Park, <strong>I. McInerney</strong>, and B. Stellato, “GPU-Accelerated Algorithm Hedging for Linear and Quadratic Programming,” Nov. 2026.</span>
+
+<p>
+
+
+
+
+<span class="pub_icons"><a href="https://arxiv.com/abs/2611.41845" target="_blank"><i class="ai ai-fw ai-arxiv"></i>arXiv: 2611.41845</a></span>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<br />
+
+<button class="button button-abs left-align" onclick="toggleViewer('keyword', 'baicev2026gpuacceleratedalgorithmhedginglinear', 'abstract')">Abstract <i id="keyword-abstract-button-baicev2026gpuacceleratedalgorithmhedginglinear" class="fas fa-caret-down"></i></button>
+
+<button class="button button-bib left-align" onclick="toggleViewer('keyword', 'baicev2026gpuacceleratedalgorithmhedginglinear', 'bibtex', '')">Bibtex <i id="keyword-bibtex-button-baicev2026gpuacceleratedalgorithmhedginglinear" class="fas fa-caret-down"></i></button>
+
+<br />
+
+<div id="keyword-abstract-baicev2026gpuacceleratedalgorithmhedginglinear" class="summary" style="display: none;">
+<div><p>We present a GPU-accelerated first-order solver for linear programs (LPs) and convex quadratic programs (QPs) that runs an ensemble of algorithm variants on the same problem as a single batch, and stops as soon as one of them converges. We call this algorithm hedging, since no single variant is best on every problem and the ensemble protects the solver against a poor choice of variant. The variants differ in acceleration scheme, step-size rule, and relaxation parameter, but share the same problem matrices. On a GPU, all variants then share one sparse matrix product at a fraction of the cost of separate runs. The underlying method is the alternating direction method of multipliers, in which we replace the linear system solve with one preconditioned projected gradient step, so each iteration needs only matrix-vector products and simple projections. With Halpern iteration and restarts, the method converges linearly on problems with polyhedral constraints, and its iterates certify primal and dual infeasibility. The same batching also solves many instances of a parametric LP or QP at once, with several variants per instance. Our open-source implementation, OSQP-LF, is the new GPU mode of the OSQP solver. On five standard benchmark sets, MIPLIB and Mittelmann for LPs, and Maros-Meszaros, SuiteSparse, and QPLIB for QPs, it is the fastest GPU first-order solver in most cases, and hedging makes it up to five times faster than a single variant. In a portfolio backtest with thousands of QPs, warm starting and batching reduce the total solve time by one to two orders of magnitude compared with interior-point solvers.</p>
+</div>
+</div>
+
+<div id="keyword-bibtex-baicev2026gpuacceleratedalgorithmhedginglinear" class="summary" style="display: none;">
+<pre>@unpublished{baicev2026gpuacceleratedalgorithmhedginglinear,
+  title = {{GPU}-Accelerated Algorithm Hedging for Linear and Quadratic Programming},
+  author = {Baicev, Liubomir Maxim and Park, Jisun and McInerney, Ian and Stellato, Bartolomeo},
+  year = {2026},
+  month = nov,
+  arxiv = {2611.41845}
+}
+</pre>
+</div>
+
+
+<a href="https://scholar.google.co.uk/citations?hl=en&amp;view_op=view_citation&amp;citation_for_view=FhYROr4AAAAJ:4DMP91E08xMC" target="_blank"><img src="https://img.shields.io/badge/dynamic/json.svg?label=Citations&amp;logo=google-scholar&amp;url=https://ism.engineer/content/citation_count.json&amp;query=baicev2026gpuacceleratedalgorithmhedginglinear&amp;color=blue" /></a>
+
+
+
+</p>
+
+</div>
+</li>
+<li class="csl-point-conference-icon"><span class="csl-index">[C13]</span><!--
     * Bold my name when it appears in the author's list
     * Replace all uses of italics with the <em> tag so it actually shows up as italics
     * Replace all uses of bold with the <strong> tag so it actually shows up as bold
@@ -5758,7 +5897,77 @@ document.getElementById('div-' + param.value).style.display = 'block';
 </p>
 
 </div>
-</li></div><div id="div-software" style="display: none;"><div class="csl-year-icon"><h2 class="csl-year-header">Software</h2></div><li class="csl-point-journal-icon"><span class="csl-index">[J4]</span><!--
+</li></div><div id="div-software" style="display: none;"><div class="csl-year-icon"><h2 class="csl-year-header">Software</h2></div><li class="csl-point-journal-icon"><span class="csl-index">[PP1]</span><!--
+    * Bold my name when it appears in the author's list
+    * Replace all uses of italics with the <em> tag so it actually shows up as italics
+    * Replace all uses of bold with the <strong> tag so it actually shows up as bold
+-->
+<div class="csl-block csl-content">
+<span id="baicev2026gpuacceleratedalgorithmhedginglinear">L. M. Baicev, J. Park, <strong>I. McInerney</strong>, and B. Stellato, “GPU-Accelerated Algorithm Hedging for Linear and Quadratic Programming,” Nov. 2026.</span>
+
+<p>
+
+
+
+
+<span class="pub_icons"><a href="https://arxiv.com/abs/2611.41845" target="_blank"><i class="ai ai-fw ai-arxiv"></i>arXiv: 2611.41845</a></span>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<br />
+
+<button class="button button-abs left-align" onclick="toggleViewer('keyword', 'baicev2026gpuacceleratedalgorithmhedginglinear', 'abstract')">Abstract <i id="keyword-abstract-button-baicev2026gpuacceleratedalgorithmhedginglinear" class="fas fa-caret-down"></i></button>
+
+<button class="button button-bib left-align" onclick="toggleViewer('keyword', 'baicev2026gpuacceleratedalgorithmhedginglinear', 'bibtex', '')">Bibtex <i id="keyword-bibtex-button-baicev2026gpuacceleratedalgorithmhedginglinear" class="fas fa-caret-down"></i></button>
+
+<br />
+
+<div id="keyword-abstract-baicev2026gpuacceleratedalgorithmhedginglinear" class="summary" style="display: none;">
+<div><p>We present a GPU-accelerated first-order solver for linear programs (LPs) and convex quadratic programs (QPs) that runs an ensemble of algorithm variants on the same problem as a single batch, and stops as soon as one of them converges. We call this algorithm hedging, since no single variant is best on every problem and the ensemble protects the solver against a poor choice of variant. The variants differ in acceleration scheme, step-size rule, and relaxation parameter, but share the same problem matrices. On a GPU, all variants then share one sparse matrix product at a fraction of the cost of separate runs. The underlying method is the alternating direction method of multipliers, in which we replace the linear system solve with one preconditioned projected gradient step, so each iteration needs only matrix-vector products and simple projections. With Halpern iteration and restarts, the method converges linearly on problems with polyhedral constraints, and its iterates certify primal and dual infeasibility. The same batching also solves many instances of a parametric LP or QP at once, with several variants per instance. Our open-source implementation, OSQP-LF, is the new GPU mode of the OSQP solver. On five standard benchmark sets, MIPLIB and Mittelmann for LPs, and Maros-Meszaros, SuiteSparse, and QPLIB for QPs, it is the fastest GPU first-order solver in most cases, and hedging makes it up to five times faster than a single variant. In a portfolio backtest with thousands of QPs, warm starting and batching reduce the total solve time by one to two orders of magnitude compared with interior-point solvers.</p>
+</div>
+</div>
+
+<div id="keyword-bibtex-baicev2026gpuacceleratedalgorithmhedginglinear" class="summary" style="display: none;">
+<pre>@unpublished{baicev2026gpuacceleratedalgorithmhedginglinear,
+  title = {{GPU}-Accelerated Algorithm Hedging for Linear and Quadratic Programming},
+  author = {Baicev, Liubomir Maxim and Park, Jisun and McInerney, Ian and Stellato, Bartolomeo},
+  year = {2026},
+  month = nov,
+  arxiv = {2611.41845}
+}
+</pre>
+</div>
+
+
+<a href="https://scholar.google.co.uk/citations?hl=en&amp;view_op=view_citation&amp;citation_for_view=FhYROr4AAAAJ:4DMP91E08xMC" target="_blank"><img src="https://img.shields.io/badge/dynamic/json.svg?label=Citations&amp;logo=google-scholar&amp;url=https://ism.engineer/content/citation_count.json&amp;query=baicev2026gpuacceleratedalgorithmhedginglinear&amp;color=blue" /></a>
+
+
+
+</p>
+
+</div>
+</li>
+<li class="csl-point-journal-icon"><span class="csl-index">[J4]</span><!--
     * Bold my name when it appears in the author's list
     * Replace all uses of italics with the <em> tag so it actually shows up as italics
     * Replace all uses of bold with the <strong> tag so it actually shows up as bold
@@ -6419,7 +6628,76 @@ document.getElementById('div-' + param.value).style.display = 'block';
 </div>
 
 <div id="bibliography-year" style="display: none;">
-<ul class="bibliography"><div class="csl-year-icon"><h2 class="csl-year-header">2026</h2></div><li class="csl-point-journal-icon"><span class="csl-index">[J4]</span><!--
+<ul class="bibliography"><div class="csl-year-icon"><h2 class="csl-year-header">2026</h2></div><li class="csl-point-journal-icon"><span class="csl-index">[PP1]</span><!--
+    * Bold my name when it appears in the author's list
+    * Replace all uses of italics with the <em> tag so it actually shows up as italics
+    * Replace all uses of bold with the <strong> tag so it actually shows up as bold
+-->
+<div class="csl-block csl-content">
+<span id="baicev2026gpuacceleratedalgorithmhedginglinear">L. M. Baicev, J. Park, <strong>I. McInerney</strong>, and B. Stellato, “GPU-Accelerated Algorithm Hedging for Linear and Quadratic Programming,” Nov. 2026.</span>
+
+<p>
+
+
+
+
+<span class="pub_icons"><a href="https://arxiv.com/abs/2611.41845" target="_blank"><i class="ai ai-fw ai-arxiv"></i>arXiv: 2611.41845</a></span>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<br />
+
+<button class="button button-abs left-align" onclick="toggleViewer('year', 'baicev2026gpuacceleratedalgorithmhedginglinear', 'abstract')">Abstract <i id="year-abstract-button-baicev2026gpuacceleratedalgorithmhedginglinear" class="fas fa-caret-down"></i></button>
+
+<button class="button button-bib left-align" onclick="toggleViewer('year', 'baicev2026gpuacceleratedalgorithmhedginglinear', 'bibtex', '')">Bibtex <i id="year-bibtex-button-baicev2026gpuacceleratedalgorithmhedginglinear" class="fas fa-caret-down"></i></button>
+
+<br />
+
+<div id="year-abstract-baicev2026gpuacceleratedalgorithmhedginglinear" class="summary" style="display: none;">
+<div><p>We present a GPU-accelerated first-order solver for linear programs (LPs) and convex quadratic programs (QPs) that runs an ensemble of algorithm variants on the same problem as a single batch, and stops as soon as one of them converges. We call this algorithm hedging, since no single variant is best on every problem and the ensemble protects the solver against a poor choice of variant. The variants differ in acceleration scheme, step-size rule, and relaxation parameter, but share the same problem matrices. On a GPU, all variants then share one sparse matrix product at a fraction of the cost of separate runs. The underlying method is the alternating direction method of multipliers, in which we replace the linear system solve with one preconditioned projected gradient step, so each iteration needs only matrix-vector products and simple projections. With Halpern iteration and restarts, the method converges linearly on problems with polyhedral constraints, and its iterates certify primal and dual infeasibility. The same batching also solves many instances of a parametric LP or QP at once, with several variants per instance. Our open-source implementation, OSQP-LF, is the new GPU mode of the OSQP solver. On five standard benchmark sets, MIPLIB and Mittelmann for LPs, and Maros-Meszaros, SuiteSparse, and QPLIB for QPs, it is the fastest GPU first-order solver in most cases, and hedging makes it up to five times faster than a single variant. In a portfolio backtest with thousands of QPs, warm starting and batching reduce the total solve time by one to two orders of magnitude compared with interior-point solvers.</p>
+</div>
+</div>
+
+<div id="year-bibtex-baicev2026gpuacceleratedalgorithmhedginglinear" class="summary" style="display: none;">
+<pre>@unpublished{baicev2026gpuacceleratedalgorithmhedginglinear,
+  title = {{GPU}-Accelerated Algorithm Hedging for Linear and Quadratic Programming},
+  author = {Baicev, Liubomir Maxim and Park, Jisun and McInerney, Ian and Stellato, Bartolomeo},
+  year = {2026},
+  month = nov,
+  arxiv = {2611.41845}
+}
+</pre>
+</div>
+
+
+<a href="https://scholar.google.co.uk/citations?hl=en&amp;view_op=view_citation&amp;citation_for_view=FhYROr4AAAAJ:4DMP91E08xMC" target="_blank"><img src="https://img.shields.io/badge/dynamic/json.svg?label=Citations&amp;logo=google-scholar&amp;url=https://ism.engineer/content/citation_count.json&amp;query=baicev2026gpuacceleratedalgorithmhedginglinear&amp;color=blue" /></a>
+
+
+
+</p>
+
+</div>
+</li><li class="csl-point-journal-icon"><span class="csl-index">[J4]</span><!--
     * Bold my name when it appears in the author's list
     * Replace all uses of italics with the <em> tag so it actually shows up as italics
     * Replace all uses of bold with the <strong> tag so it actually shows up as bold
