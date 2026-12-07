@@ -1,3 +1,14 @@
+@unpublished{baicev2026gpuacceleratedalgorithmhedginglinear,
+    title = {{GPU}-Accelerated Algorithm Hedging for Linear and Quadratic Programming},
+    author={Liubomir Maxim Baicev and Jisun Park and Ian McInerney and Bartolomeo Stellato},
+    year = {2026},
+    month = {11},
+    abstract = {We present a GPU-accelerated first-order solver for linear programs (LPs) and convex quadratic programs (QPs) that runs an ensemble of algorithm variants on the same problem as a single batch, and stops as soon as one of them converges. We call this algorithm hedging, since no single variant is best on every problem and the ensemble protects the solver against a poor choice of variant. The variants differ in acceleration scheme, step-size rule, and relaxation parameter, but share the same problem matrices. On a GPU, all variants then share one sparse matrix product at a fraction of the cost of separate runs. The underlying method is the alternating direction method of multipliers, in which we replace the linear system solve with one preconditioned projected gradient step, so each iteration needs only matrix-vector products and simple projections. With Halpern iteration and restarts, the method converges linearly on problems with polyhedral constraints, and its iterates certify primal and dual infeasibility. The same batching also solves many instances of a parametric LP or QP at once, with several variants per instance. Our open-source implementation, OSQP-LF, is the new GPU mode of the OSQP solver. On five standard benchmark sets, MIPLIB and Mittelmann for LPs, and Maros-Meszaros, SuiteSparse, and QPLIB for QPs, it is the fastest GPU first-order solver in most cases, and hedging makes it up to five times faster than a single variant. In a portfolio backtest with thousands of QPs, warm starting and batching reduce the total solve time by one to two orders of magnitude compared with interior-point solvers.},
+    arxiv = {2611.41845},
+    keywords = {Optimization, Software},
+    scholar_id = {FhYROr4AAAAJ:4DMP91E08xMC},
+}
+
 @article{Pattinson2026_Fortitude,
     title = {Fortitude: The Fortran Linter},
     author = {Pattinson, Liam and Hill, Peter and Aird, Connor and Dean, Ava and Gandon, Cyril and McInerney, Ian and Sherratt, Violet and Vanlaer, Vincent},
